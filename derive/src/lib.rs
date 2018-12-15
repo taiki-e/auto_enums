@@ -1,7 +1,8 @@
 #![crate_type = "proc-macro"]
 #![recursion_limit = "256"]
-#![doc(html_root_url = "https://docs.rs/auto_enumerate_derive/0.1.1")]
+#![doc(html_root_url = "https://docs.rs/auto_enumerate_derive/0.1.2")]
 
+extern crate derive_utils;
 extern crate lazy_static;
 extern crate proc_macro;
 extern crate proc_macro2;

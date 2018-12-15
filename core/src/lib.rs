@@ -1,6 +1,6 @@
 #![crate_type = "proc-macro"]
 #![recursion_limit = "256"]
-#![doc(html_root_url = "https://docs.rs/auto_enumerate_core/0.1.1")]
+#![doc(html_root_url = "https://docs.rs/auto_enumerate_core/0.1.2")]
 
 extern crate proc_macro;
 extern crate proc_macro2;

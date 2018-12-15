@@ -1,12 +1,11 @@
 [package]
 name = "auto_enumerate"
 # NB: When modifying, also modify html_root_url in lib.rs
-version = "0.1.1"
+version = "0.1.2"
 authors = ["Taiki Endo <te316e89@gmail.com>"]
 license = "Apache-2.0/MIT"
 description = "crate renamed to [auto_enums](https://crates.io/crates/auto_enums)"
-documentation = "https://docs.rs/auto_enumerate/"
-keywords = ["enum", "macros", "derive", "attribute"]
+repository = "https://github.com/taiki-e/auto_enums"
 exclude = ["/.travis.yml"]
 
 [workspace]
@@ -16,12 +15,12 @@ members = [
 ]
 
 [dependencies.auto_enumerate_core]
-version = "0.1"
+version = "0.1.2"
 path = "core"
 default-features = false
 
 [dependencies.auto_enumerate_derive]
-version = "0.1"
+version = "0.1.2"
 path = "derive"
 default-features = false
 
