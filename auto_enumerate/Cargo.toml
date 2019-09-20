@@ -1,0 +1,13 @@
+[package]
+name = "auto_enumerate"
+version = "0.2.0"
+authors = ["Taiki Endo <te316e89@gmail.com>"]
+edition = "2018"
+license = "Apache-2.0/MIT"
+repository = "https://github.com/taiki-e/auto_enums"
+description = """
+This crate renamed to `auto_enums` - use `auto_enums` crate (https://crates.io/crates/auto_enums)
+"""
+
+[badges]
+maintenance = { status = "deprecated" }
